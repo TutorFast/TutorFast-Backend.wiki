@@ -6,6 +6,15 @@ Authorization token NOT required.  Creates a new user and returns a session toke
 
 `POST /user`
 
+requires
+```javascript
+{
+  email: String,
+  username: String,
+  password: String
+}
+```
+
 returns
 ```javascript
 {
