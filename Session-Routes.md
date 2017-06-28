@@ -5,6 +5,7 @@
 Authentication NOT required.  Returns a token for the user email if the password is correct.
 
 `POST /session`
+
 requires
 ```javascript
 { 
