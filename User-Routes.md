@@ -41,3 +41,44 @@ returns
   username: String
 }
 ```
+
+## Delete User
+
+Authorization required.  Deletes the user account if the password of the account associated with the provided authorization token is provided. 
+
+`DELETE user/`
+
+requires
+```
+{
+  password: String
+}
+
+returns
+```javascript
+{
+  user: User,
+  message: String
+}
+```
+
+## Update User
+Authorization required.  If the field exists in the User model, update that field with the given value.  Fields that are not part of the user model will be ignored.
+
+`PATCH /user`
+
+requires
+```javascript
+{
+  username: ?String,
+  email: ?String,
+  password: ?String
+}
+```
+
+returns
+```javascript
+{
+  user: User
+}
+```
