@@ -11,7 +11,10 @@ requires
 {
   email: String,
   username: String,
-  password: String
+  password: String,
+  isTutor: ?Boolean,
+  subjects: ?Array<String>,
+  zipCode: ?Number,
 }
 ```
 
@@ -23,6 +26,9 @@ returns
     _id: String,
     email: String,
     username: String
+    isTutor: Boolean,
+    subjects: Array<String>,
+    zipCode: Number,
   }
 }
 ```
@@ -38,7 +44,10 @@ returns
 {
   _id: String,
   email: String,
-  username: String
+  username: String,
+  isTutor: Boolean,
+  subjects: Array<String>,
+  zipCode: Number,
 }
 ```
 
@@ -72,7 +81,10 @@ requires
 {
   username: ?String,
   email: ?String,
-  password: ?String
+  password: ?String,
+  isTutor: ?Boolean,
+  subjects: ?Array<String>,
+  zipCode: ?Number,
 }
 ```
 
