@@ -13,9 +13,11 @@ requires URL encoded
   minWage: ?number,
   maxWage: ?number
 }
+```
 
 returns
 ```javascript
 {
   tutors: [User]
 }
+```
