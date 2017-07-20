@@ -15,7 +15,7 @@ requires
   isTutor: ?Boolean,
   subjects: ?Array<String>,
   zipCode: ?Number,
-  rate: ?Number,
+  wage: ?Number,
 }
 ```
 
@@ -30,7 +30,7 @@ returns
     isTutor: Boolean,
     subjects: Array<String>,
     zipCode: Number,
-    rate: Number,
+    wage: Number,
   }
 }
 ```
@@ -50,7 +50,7 @@ returns
   isTutor: Boolean,
   subjects: Array<String>,
   zipCode: Number,
-  rate: Number,
+  wage: Number,
 }
 ```
 
@@ -88,7 +88,7 @@ requires
   isTutor: ?Boolean,
   subjects: ?Array<String>,
   zipCode: ?Number,
-  rate: ?Number,
+  wage: ?Number,
 }
 ```
 
