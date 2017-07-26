@@ -7,7 +7,7 @@ returns
 ```javascript
 {
   asTutor: Array<Appointment>,
-  asLearner: Array<Appointment,
+  asLearner: Array<Appointment>,
 }
 ```
 
