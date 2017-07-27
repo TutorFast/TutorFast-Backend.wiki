@@ -21,6 +21,7 @@ requires
   startDate: Date,
   endDate: Date,
   location: string,
+  subject: string,
 }
 ```
 
