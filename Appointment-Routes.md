@@ -11,6 +11,16 @@ returns
 }
 ```
 
+## GET /appointment/:appointmentId
+Requires auth.  Fetch an appointment that has the logged in user as the tutor or learner in the appointment.
+
+```javascript
+{
+  appointment: Appointment,
+  message: string,
+}
+```
+
 ## POST /appointment
 Requires authentication by a user with a registered card.  Creates a proposed appointment between `startDate` and `endDate`, at `location` with `tutor`.
 
