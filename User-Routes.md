@@ -54,6 +54,19 @@ returns
 }
 ```
 
+Get single user.  requires auth.
+
+`GET /user/:userId`
+
+returns
+```javascript
+{
+  user: User,
+  message: string,
+}
+```
+
+
 ## Delete User
 
 Authorization required.  Deletes the user account if the password of the account associated with the provided authorization token is provided. 
